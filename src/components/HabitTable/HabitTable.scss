@@ -1,0 +1,77 @@
+.table-wrapper {
+  flex: 1;
+  background: white;
+  border-radius: 16px;
+  overflow-x: auto;
+  border: 1px solid #eee;
+  -webkit-overflow-scrolling: touch;
+
+  @media (max-width: 768px) {
+    border-radius: 12px;
+    width: 100%; /* sidebar ke neeche full width le */
+  }
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+thead {
+  background: #fff;
+}
+
+th {
+  padding: 24px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+
+  span {
+    display: block;
+    margin-top: 8px;
+    color: gray;
+    font-size: 13px;
+    font-weight: normal;
+  }
+
+  @media (max-width: 768px) {
+    padding: 14px 10px;
+    font-size: 12px;
+    white-space: nowrap;
+
+    span {
+      font-size: 11px;
+      margin-top: 4px;
+    }
+  }
+}
+
+th:first-child {
+  text-align: left;
+
+  @media (max-width: 768px) {
+    padding-left: 14px;
+  }
+}
+
+.active-day {
+  background: #f5f4ff;
+}
+
+td {
+  padding: 22px;
+  text-align: center;
+  border-bottom: 1px solid #f1f1f1;
+
+  @media (max-width: 768px) {
+    padding: 12px 10px;
+  }
+}
+
+td:first-child {
+  @media (max-width: 768px) {
+    padding-left: 14px;
+  }
+}
