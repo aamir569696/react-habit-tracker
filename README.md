@@ -43,3 +43,4 @@ After running the command, open the local URL shown in the terminal.
 
 Live URL:
 
+https://react-habit-tracker-psi.vercel.app/
